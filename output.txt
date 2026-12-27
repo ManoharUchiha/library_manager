@@ -1,0 +1,16 @@
+LibraryItem is abstract and cannot be created directly.
+Alice borrowed: Book: Python 101 by A. Rao (ID 1)
+Could not borrow: Python 101 is already borrowed.
+Bob borrowed: Magazine: Science Weekly, issue 42 (ID 2)
+Could not borrow: Bob has reached the borrow limit of 1 item(s).
+Could not return: Bob has not borrowed Planet Earth.
+Alice returned: Python 101
+Late fee: Rs 6
+Alice's borrowed titles: []
+Bob's borrowed titles: ['Science Weekly']
+Book availability: True
+Direct access to private availability raised AttributeError.
+Book: Python 101 by A. Rao (ID 1) -> late fee for 3 days: Rs 6
+Magazine: Science Weekly, issue 42 (ID 2) -> late fee for 3 days: Rs 3
+DVD: Planet Earth, 120 minutes (ID 3) -> late fee for 3 days: Rs 15
+Total items created: 3
